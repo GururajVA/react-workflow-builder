@@ -10,8 +10,8 @@ services:
       - /app/node_modules
 
   backend:
-    build: 
-      context: ./backend
+    build:
+      context: .
       dockerfile: docker/php.Dockerfile
     ports:
       - "8000:8000"
